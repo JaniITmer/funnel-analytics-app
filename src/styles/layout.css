@@ -1,0 +1,28 @@
+.app {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.hero {
+  margin-bottom: 32px;
+}
+
+.hero h1 {
+  margin: 8px 0;
+  font-size: 36px;
+}
+
+.hero p {
+  max-width: 680px;
+  color: #5f6b7a;
+  line-height: 1.6;
+}
+
+.campaign-section {
+  margin-bottom: 28px;
+}
+
+.campaign-section h2 {
+  margin-bottom: 16px;
+}

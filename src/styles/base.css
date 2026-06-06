@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f6f7fb;
+  color: #172033;
+}
+
+button {
+  font: inherit;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #65758b;
+}
+
+.metric-label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 12px;
+  color: #6b7788;
+}
+
+.metric-value.danger {
+  color: #dc2626;
+}
+
+.metric-value.warning {
+  color: #ea580c;
+}
